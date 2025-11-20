@@ -1,0 +1,87 @@
+
+[       -------------Remaining-------------         ]
+
+        [X] 1. Hobbies
+        [X] 2. Certifications
+        [X] 3. RightPanel
+        4. Refine With Actual Data
+        5. Backend Setup/ Ktor
+        6. Host On Server With Nginx
+        7. Networking Setup / Tailscale Funnel
+
+[       -------------Remaining-------------         ]
+
+[           [1+1+1]days -> [2+3+1]days              ]
+[                 3days -> 5days                    ]
+
+
+- in the given image some of the changes are mentioned directly // follow them
+- in the BluePrintPanel make it as blank shell terminal with oh-my-zsh beautifications
+- top left corner of BluePrintPandel, will start with a  icon  then the icon for each
+  selected sections icon like a directory shown in terminal
+- For each item in Navigation panel there will be shortened list with a sub title of entries in the RightPanel
+    Example:
+        About{
+            //Personal Informations except contact info
+            //Title: Subtitle
+            Name: name
+            Languages Known: languages
+            etc.
+        }
+        Skills{
+            Hard skills: few skills +
+            soft skills: few skills +
+            tools: few tools+
+            technologies: few technologies +
+            etc.
+        }
+        Education{
+            10th: Board Name
+            10+2: Board Name
+            UG: University Name
+            PG: University Name
+        }
+        Internships{
+            Internship Titles: Organization
+        }
+        Projects{
+            Project titles: subtitle
+        }
+        Private{
+            Confidential Project: NDA required
+        }
+        Hobbies{
+            //hobbies & ECA comes here
+            Youtube: Channel Name
+            Hobbie[i]: statement
+        }
+        etc.. same structure continues for rest
+
+- BluePrintPanel:
+    - on clicking items from navigational panel A beautified markdown style general description
+      about the section based on the context also with icons and subtle colors as like Neofetch
+    - on clicking any item from RightPanel it will show Detailed view of that entry with points
+      and whatever required to present the info in beautified manner. this may include video also
+        - For video it'll show only a thumbnail and upon clicking the thumbnail video will play
+          and fill BlueprintPanel with a temporary text line stating video can not be played in
+          full screen
+
+        - Each sections entries can have different kind of view than others
+            example: entries of about and skills can be different from projects
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

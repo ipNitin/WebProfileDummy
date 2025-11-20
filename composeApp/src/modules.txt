@@ -1,0 +1,36 @@
+1. AppRoot -> Entry Point
+
+2. /components
+    [ All Common Composable Pure Helpers ]
+
+3. /config
+    [ Top Config Files & Layout specific Parameter Providers ]
+
+4. /features
+    [ All Related Feature Specific Files ]
+    1. /about
+    2. /skills
+    3. /education
+    4. /work
+    5. /eca
+    6. /certifications
+    7. /terms
+
+5. /models
+    [ Data Classes and Data Objects ]
+
+6. /theme
+    [ Top level theme Control & Declaration ]
+    1. Color.kt
+    2. Theme.kt
+    3. Typography
+
+7. /ui
+    [ Final Assembly of All UI elements - 2 levels ]
+    1. /centralConsole
+    2. /header
+    3. /navigationPanel
+    4. App.kt
+
+8. /utils
+    [ non UI helpers ]

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nitin Pandey</title>
+
+    <!-- Your stylesheet -->
+    <link rel="stylesheet" href="styles.css" type="text/css" />
+
+    <!-- Load reCAPTCHA v3 -->
+    <script
+            src=APIlinkWithKEy
+            async
+            defer>
+    </script>
+    <script>
+        // make sure this runs after grecaptcha script is loaded
+        window.__getRecaptchaToken = function(siteKey, action) {
+          return window.grecaptcha.execute(siteKey, { action: action });
+        }
+    </script>
+    <script>
+        /*
+          Minimal helper: posts JSON string to endpoint and returns response text (or throws).
+          Uses fetch and returns a Promise that resolves with the response text.
+        */
+        window.__postContact = function (endpoint, bodyJsonString) {
+          return fetch(endpoint, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: bodyJsonString
+          }).then(function (resp) {
+            return resp.text().then(function (text) {
+              // resolve with an object containing ok/status/text so Kotlin can inspect
+              return JSON.stringify({ ok: resp.ok, status: resp.status, text: text });
+            });
+          });
+        };
+    </script>
+
+    <script>
+        // index.html or prefetch.js
+        window.__fetchJsonText = function (url) {
+            return fetch(url, { method: "GET", cache: "default" })
+                .then(resp => {
+                    if (!resp.ok) throw new Error("fetch failed: " + resp.status);
+                    return resp.text(); // important: raw JSON string
+                }
+            );
+        };
+    </script>
+    <script src="loader.js"></script>
+
+
+
+    <!-- Your Compose Web bundle -->
+    <script src="composeApp.js" type="application/javascript"></script>
+</head>
+<body>
+</body>
+</html>
